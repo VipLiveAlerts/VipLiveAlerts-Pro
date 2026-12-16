@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viplivealerts-pro.com/sitemap.xml
