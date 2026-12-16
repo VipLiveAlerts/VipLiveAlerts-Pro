@@ -21,7 +21,7 @@
   :root{
     --bg:#07060e; --bg-2:#0c0a1a; --panel:#100d24; --panel-2:#161130;
     --line:#28204d; --line-soft:#1c1739;
-    --ink:#f2f0ff; --ink-2:#d0d0d0; --accent:#6b5eff; --accent-deep:#3d2fbf;
+    --ink:#ffffff; --ink-2:#d0d0d0; --accent:#6b5eff; --accent-deep:#3d2fbf;
     --green:#22c55e; --red:#ef4444;
     --radius:18px;
     --font-display:"Unbounded",system-ui,sans-serif;
@@ -61,6 +61,7 @@
   .ticker-track{display:inline-flex;padding:9px 0;animation:tick 45s linear infinite}
   .ticker-track span{padding:0 22px;color:var(--ink-2)}
   .ticker-track b{color:var(--ink);font-weight:600}
+.ticker-track span,.ticker-track b{font-size:12px!important;line-height:1.2!important}
   .up{color:var(--green)} .down{color:var(--red)}
   @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
@@ -209,9 +210,9 @@ body{position:relative}
         <svg viewBox="0 0 200 120" width="100%" role="img" aria-label="Fear and greed gauge">
           <path d="M 20 105 A 85 85 0 0 1 180 105" fill="none" stroke="#1c1739" stroke-width="16" stroke-linecap="round"/>
           <path id="gaugeArc" d="M 20 105 A 85 85 0 0 1 180 105" fill="none" stroke="#6b5eff" stroke-width="16" stroke-linecap="round" stroke-dasharray="267" stroke-dashoffset="267"/>
-          <line id="gaugeNeedle" x1="100" y1="105" x2="100" y2="35" stroke="#f2f0ff" stroke-width="3" stroke-linecap="round"/>
-          <circle cx="100" cy="105" r="7" fill="#f2f0ff"/>
-          <text id="gaugeText" x="100" y="98" text-anchor="middle" fill="#f2f0ff" font-size="26" font-weight="700" font-family="system-ui">&mdash;</text>
+          <line id="gaugeNeedle" x1="100" y1="105" x2="100" y2="35" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="100" cy="105" r="7" fill="#ffffff"/>
+          <text id="gaugeText" x="100" y="98" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="700" font-family="system-ui">&mdash;</text>
         </svg>
       </div>
       <div class="gauge-info">
@@ -227,7 +228,7 @@ body{position:relative}
     <p class="sub">Interactive TradingView chart &mdash; zoom, change timeframes, add indicators.</p>
     <div class="tv-wrap">
       <div class="tradingview-widget-container" id="tvBox">
-        <div class="tv-fallback" id="tvFallback" style="display:none">Chart failed to load. <a href="https://www.tradingview.com/?offer_id=10&amp;aff_id=27456&amp;source=VipLiveAlerts.com" target="_blank" rel="noopener" style="color:#6b5eff">Open TradingView</a> instead.</div>
+        <div class="tv-fallback" id="tvFallback" style="display:none">Chart failed to load. <a href="https://www.tradingview.com/?offer_id=10&amp;aff_id=27456&amp;source=VipLiveAlerts.com" target="_blank" rel="noopener" style="color:#ffffff;text-decoration-color:#6B5EFF">Open TradingView</a> instead.</div>
         <div class="tradingview-widget-container__widget" style="height:100%"></div>
         <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
         {
@@ -276,18 +277,18 @@ body{position:relative}
   <div style="max-width:920px;margin:0 auto;text-align:center;">
     <div style="color:#6B5EFF;font-weight:700;letter-spacing:2px;font-size:12px;text-transform:uppercase;">Kraken</div>
     <h2 style="color:#fff;font-size:32px;line-height:1.2;margin:12px 0;">Official Kraken Affiliate</h2>
-    <p style="color:#d6d6e8;font-size:17px;line-height:1.6;margin:0 auto;max-width:720px;">Trade crypto on Kraken, one of the world's most trusted cryptocurrency exchanges.</p>
+    <p style="color:#c9c9d1;font-size:17px;line-height:1.6;margin:0 auto;max-width:720px;">Trade crypto on Kraken, one of the world's most trusted cryptocurrency exchanges.</p>
     <h3 style="color:#fff;font-size:20px;margin:32px 0 14px;">Latest Kraken News</h3>
     <ul style="list-style:none;padding:0;margin:0 auto 14px;max-width:720px;text-align:left;">
-      <li style="margin:10px 0;"><a href="https://viplivealerts-nfts.pages.dev/kraken-news/" target="_blank" rel="noopener" style="color:#b7b0ff;text-decoration:none;">Earn up to 3.5% APY* on your idle assets with the EURC Vault</a></li>
-      <li style="margin:10px 0;"><a href="https://viplivealerts-nfts.pages.dev/kraken-news/" target="_blank" rel="noopener" style="color:#b7b0ff;text-decoration:none;">EURC Vault on Kraken Pro</a></li>
-      <li style="margin:10px 0;"><a href="https://viplivealerts-nfts.pages.dev/kraken-news/" target="_blank" rel="noopener" style="color:#b7b0ff;text-decoration:none;">xStocks margin pairs</a></li>
+      <li style="margin:10px 0;"><a href="https://viplivealerts-nfts.pages.dev/kraken-news/" target="_blank" rel="noopener" style="color:#c9c9d1;text-decoration:none;">Earn up to 3.5% APY* on your idle assets with the EURC Vault</a></li>
+      <li style="margin:10px 0;"><a href="https://viplivealerts-nfts.pages.dev/kraken-news/" target="_blank" rel="noopener" style="color:#c9c9d1;text-decoration:none;">EURC Vault on Kraken Pro</a></li>
+      <li style="margin:10px 0;"><a href="https://viplivealerts-nfts.pages.dev/kraken-news/" target="_blank" rel="noopener" style="color:#c9c9d1;text-decoration:none;">xStocks margin pairs</a></li>
     </ul>
-    <p style="margin:0 0 26px;"><a href="https://viplivealerts-nfts.pages.dev/kraken-news/" target="_blank" rel="noopener" style="color:#6B5EFF;font-weight:700;text-decoration:none;">More Kraken news</a></p>
+    <p style="margin:0 0 26px;"><a href="https://viplivealerts-nfts.pages.dev/kraken-news/" target="_blank" rel="noopener" style="color:#ffffff;text-decoration-color:#6B5EFF;font-weight:700;text-decoration:none;">More Kraken news</a></p>
     <p style="margin:0 0 14px;"><a href="https://kraken.pxf.io/9Lrydy" target="_blank" rel="sponsored noopener" style="display:inline-block;background:#6B5EFF;color:#fff;padding:14px 30px;border-radius:10px;font-weight:700;text-decoration:none;">Trade on Kraken</a></p>
-    <p style="color:#a8a3c7;font-size:13px;line-height:1.6;margin:6px 0;">We may earn a commission, at no cost to you.</p>
-    <p style="color:#a8a3c7;font-size:13px;line-height:1.6;margin:6px 0;">Sign up on this device/browser so your account is credited correctly.</p>
-    <p style="color:#a8a3c7;font-size:13px;line-height:1.6;margin:6px 0;">Crypto is risky and volatile — nothing here is financial advice or a promise of returns.</p>
+    <p style="color:#9a9aa8;font-size:13px;line-height:1.6;margin:6px 0;">We may earn a commission, at no cost to you.</p>
+    <p style="color:#9a9aa8;font-size:13px;line-height:1.6;margin:6px 0;">Sign up on this device/browser so your account is credited correctly.</p>
+    <p style="color:#9a9aa8;font-size:13px;line-height:1.6;margin:6px 0;">Crypto is risky and volatile — nothing here is financial advice or a promise of returns.</p>
   </div>
 </section>
 <footer>
@@ -414,7 +415,7 @@ body{position:relative}
   function tickerError(){
     try {
       var box = el("tickerTrack");
-      if (box) box.innerHTML = '<span>Live prices unavailable &mdash; <a href="#" onclick="window.__vlpRetry();return false;" style="color:#6b5eff">tap to retry</a></span>';
+      if (box) box.innerHTML = '<span>Live prices unavailable &mdash; <a href="#" onclick="window.__vlpRetry();return false;" style="color:#ffffff;text-decoration-color:#6B5EFF">tap to retry</a></span>';
     } catch(e){ log("tickerError exception: " + e.message); }
   }
 
@@ -423,7 +424,7 @@ body{position:relative}
       var body = el("coinRows");
       if (!body) return;
       if (!coins || !coins.length){
-        body.innerHTML = '<tr><td colspan="5" style="text-align:center">Data unavailable &mdash; <a href="#" onclick="window.__vlpRetry();return false;" style="color:#6b5eff">try again</a></td></tr>';
+        body.innerHTML = '<tr><td colspan="5" style="text-align:center">Data unavailable &mdash; <a href="#" onclick="window.__vlpRetry();return false;" style="color:#ffffff;text-decoration-color:#6B5EFF">try again</a></td></tr>';
         return;
       }
       body.innerHTML = coins.map(function(c){
